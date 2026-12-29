@@ -16,7 +16,9 @@ minutes to load. This loader halves that. Its pulse timings —
 pilot 2042 T-states × 494, sync 875/613, zero bit 428+428, one bit
 855+855 — run at roughly double the ROM loader's bit rate while
 staying well inside what the Spectrum's EAR input and a decent tape
-signal can follow. Z80 assembly source is included.
+signal can follow. This turbo loader is an extracted
+implementation of the Brian Bloodaxe turbo loader. Z80 assembly
+source is included.
 
 ## Build a turbo tape for your game
 
@@ -82,12 +84,22 @@ each block's length and load address, loads the SCREEN$ and game
 at turbo speed, checks each block, and jumps to the game entry
 point. `src/turbo_loader.asm` is the full source.
 
+## Adapt it with an AI agent
+
+AI agentic adaptation of this turbo loader is encouraged, for ease
+of use in games released using this loader. Point your AI coding
+agent at this repository and your game, and ask it to build your
+turbo tape, adjust the block layout, or adapt the loader source to
+your release. The builder, the assembly source and this README are
+written to be read and used by an agent as easily as by a person.
+
 ## Keywords
 
 ZX Spectrum, Sinclair, 48K, turbo loader, fast loader, cassette,
 tape loading, TZX, TAP, EAR socket, SCREEN$, Z80 assembly, machine
 code, retro computing, 8-bit, Fuse emulator, real hardware,
-loading screen, game loader, SANYALnet Labs.
+loading screen, game loader, Brian Bloodaxe, AI agent,
+SANYALnet Labs.
 
 ## Licence
 
