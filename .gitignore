@@ -1,0 +1,4 @@
+*.tzx
+*.bin
+*.sym
+__pycache__/
